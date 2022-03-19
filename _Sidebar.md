@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.inspimundo.com%2F2018%2F12%2Fmaquinas-expendedoras-de-libros%2F&psig=AOvVaw1YaOLpf3zISUv5pIfntEej&ust=1647805105989000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCJCR5oj10vYCFQAAAAAdAAAAABAD)
