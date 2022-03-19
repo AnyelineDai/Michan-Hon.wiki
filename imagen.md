@@ -1,0 +1,1 @@
+![](https://www.vendival.com/wp-content/uploads/2017/02/maquinas-de-vending-de-libros.jpg)
