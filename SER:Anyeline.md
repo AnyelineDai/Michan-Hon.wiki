@@ -17,7 +17,7 @@ En algunas ocasiones una situación muy frustrante donde había mucho peso a nue
 
 El hecho de volver a estar con mis amigos y compartir con ellos.
 
-¿Cuál ha sido el impacto al terminar este primer semestre con el retorno a clases?
+**¿Cuál ha sido el impacto al terminar este primer semestre con el retorno a clases?**
 
 El volver a hablar con personas ya no solo por medio dé una pantalla, volver a compartir.
 
